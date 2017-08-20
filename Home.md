@@ -133,7 +133,7 @@ https://goo.gl/42ktYx
 2- advancing the blog(Recommended) : 
 https://goo.gl/urME13
 
-3- ### Blog API with django(Recommended):
+### 3-Blog API with django(Recommended):
 https://goo.gl/QE2LXd
 ----------------------------------------------------------------------------------
 ### advanced topics
