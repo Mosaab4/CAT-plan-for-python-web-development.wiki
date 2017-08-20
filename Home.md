@@ -139,7 +139,7 @@ https://goo.gl/QE2LXd
 ### advanced topics
 1- Angular + django
 https://goo.gl/CZ2ete
-2- advanced twitter-like app using(bootstrap-jQuery-ajax):
+2- ### advanced twitter-like app using(bootstrap-jQuery-ajax):
 https://goo.gl/qufkTL
 
 
