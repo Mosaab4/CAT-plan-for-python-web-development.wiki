@@ -116,6 +116,9 @@ https://goo.gl/rHa0PZ
 ### Books
 Two Scoops of Django: Best Practices for Django 1.8 
 ----------------------------------------------------------------------------------
+
+***
+
 ### Deploy your Web App with Heroku (available offline):
 https://goo.gl/w8EcDt
 
